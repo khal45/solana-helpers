@@ -13,7 +13,7 @@ This crate is meant to reduce boilerplate around common tasks like:
 
 ```toml
 [dependencies]
-solana-helpers = { path = "add path to the crate here" }
+solana-helpers = { path = "../path/to/anchor-helpers" }
 ```
 
 ### From Git (optional)
@@ -44,7 +44,19 @@ use solana-helpers::transfer_from_user_token_account;
     )?;
 ```
 
-## Versioning
+## Version Compatibility
 
-This crate follows Anchor and Solana version compatibility.
-Always ensure dependency versions match your Anchor toolchain.
+This project is developed against specific versions of Solana, Anchor, and related dependencies.
+
+Compatibility with other versions is not guaranteed and may break without notice.
+No guarantees are made regarding backward or forward compatibility. Please ensure your dependencies are compatible with the ones in the Cargo.toml.
+
+# ⚠️ Disclaimer
+
+This project is provided as-is, without any warranties or guarantees of any kind.
+
+No guarantee is made regarding the correctness, safety, security, or completeness of the code.
+This codebase has not been audited, formally reviewed, or stress-tested, and critical security checks may be missing.
+
+Use this code at your own risk.
+You are fully responsible for reviewing, testing, and validating the code before using it in any production or security-sensitive environment.
