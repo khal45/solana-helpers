@@ -94,7 +94,7 @@ pub fn transfer_sol_from_user<'info>(
 /// system-owned account (EOA or PDA).
 pub fn transfer_sol_from_pda<'info>(
     from: &SystemAccount<'info>,
-    to: &SystemAccount<'info>,
+    to: &AccountInfo<'info>,
     amount: u64,
     system_program: &Program<'info, System>,
     signer_seeds: &[&[&[u8]]],
